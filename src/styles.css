@@ -1,0 +1,43 @@
+@import 'tailwindcss';
+@import "flowbite/src/themes/default";
+@plugin "flowbite/plugin";
+@source "../node_modules/flowbite";
+
+@utility container {
+  margin-inline: auto;
+  width: 95%;
+}
+
+@theme {
+  --color-primary-50: #EFF8FF;
+  --color-primary-600: #0088DC;
+  --color-primary-700: #006CB5;
+
+  --color-secondary: #0B2454;
+  --color-background: #F8FAFC;
+  --color-danger: #FB2C36;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  font-family: 'Cairo', sans-serif;
+  background-color: #FFFFFF;
+  color: var(--color-secondary);
+}
+
+.cr {
+  cursor: pointer;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
