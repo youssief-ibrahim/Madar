@@ -16,6 +16,8 @@
   --color-secondary: #0B2454;
   --color-background: #F8FAFC;
   --color-danger: #FB2C36;
+
+  --font-sans: 'IBM Plex Sans Arabic', sans-serif;
 }
 
 html {
@@ -24,7 +26,7 @@ html {
 }
 
 body {
-  font-family: 'Cairo', sans-serif;
+  font-family: var(--font-sans);
   background-color: #FFFFFF;
   color: var(--color-secondary);
 }

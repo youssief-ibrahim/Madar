@@ -5,7 +5,8 @@ import { Services } from './pages/services/services';
 import { Contact } from './pages/contact/contact';
 
 export const routes: Routes = [
-  { path: '', component: Home, title: 'مدار | الرئيسية' },
+  { path: '', redirectTo: 'home', pathMatch: 'full' },
+  { path: 'home', component: Home, title: 'مدار | الرئيسية' },
   { path: 'about', component: About, title: 'مدار | من نحن' },
   { path: 'services', component: Services, title: 'مدار | خدماتنا' },
   { path: 'contact', component: Contact, title: 'مدار | تواصل معنا' },
