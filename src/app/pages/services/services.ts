@@ -171,4 +171,31 @@ export class Services {
     }
   ];
 
+    experince = [
+    {
+      id: 1,
+      icon: 'fa-solid fa-award',
+      title: '+20',
+      description: 'سنوات من الخبرة',
+    },
+    {
+      id: 2,
+      icon: 'fa-solid fa-solar-panel',
+      title: '+200',
+      description: 'مشروع منجز',
+    },
+    {
+      id: 3,
+      icon: 'fa-solid fa-headset',
+      title: '24/7',
+      description: 'دعم فني',
+    },
+    {
+      id: 4,
+      icon: 'fa-solid fa-leaf',
+      title: '100%',
+      description: 'طاقة نظيفة',
+    }
+  ];
+
 }

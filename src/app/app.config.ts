@@ -8,6 +8,6 @@ export const appConfig: ApplicationConfig = {
   providers: [
     provideBrowserGlobalErrorListeners(),
     provideZoneChangeDetection({ eventCoalescing: true }),
-    provideRouter(routes,withViewTransitions(),withInMemoryScrolling({scrollPositionRestoration:"top"})),
+    provideRouter(routes,withViewTransitions(),withInMemoryScrolling({scrollPositionRestoration:"enabled", anchorScrolling:"enabled"})),
   ]
 };

@@ -82,13 +82,12 @@
             {{ service.description }}
           </p>
 
-          <a [href]="'#service-' + service.id"
+         <a routerLink="/services"
+            [fragment]="'service-' + service.id"
             class="flex items-center gap-2 text-primary-700 font-semibold mt-auto">
-
             تفاصيل الخدمة
             <i class="fa-solid fa-arrow-left"></i>
-
-          </a>
+        </a>
 
         </div>
 
@@ -99,3 +98,180 @@
   </div>
 
 </section>
+
+@for (service of services; track service.id; let i = $index) {
+
+  <section [id]="'service-' + service.id"
+    [class.bg-background]="i % 2 === 0"
+    [class.bg-white]="i % 2 !== 0"
+    class="py-16 md:py-24 lg:py-28">
+
+    <div class="container">
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 items-start gap-10 lg:gap-16">
+
+        <div [class.lg:order-2]="i % 2 !== 0"
+          class="bg-linear-to-br from-primary-700 to-primary-600 rounded-3xl p-2 md:p-4 shadow-xl">
+
+          <img [src]="service.image" [alt]="service.title"
+            class="w-full aspect-square object-cover rounded-2xl border-4 border-white/20"
+            loading="lazy">
+        </div>
+
+        <div>
+
+          <div class="w-16 h-16 rounded-2xl bg-linear-to-br from-primary-700 to-primary-600
+            text-white flex items-center justify-center shadow-md mb-6">
+
+            <i class="{{ service.icon }} text-3xl"></i>
+
+          </div>
+
+          <h2 class="text-3xl md:text-4xl font-bold text-secondary mb-5">
+            {{ service.title }}
+          </h2>
+
+          <p class="text-lg text-gray-600 leading-relaxed mb-8">
+            {{ service.details }}
+          </p>
+
+          <h3 class="text-xl font-bold text-secondary mb-4">
+            المميزات التقنية:
+          </h3>
+
+          <div class="flex flex-col gap-3 mb-8">
+
+            @for (feature of service.features; track feature) {
+
+              <div class="flex items-center gap-3 text-gray-600">
+                <i class="fa-solid fa-check text-primary-600"></i>
+                <span>{{ feature }}</span>
+              </div>
+
+            }
+
+          </div>
+
+          <div class="bg-primary-50 border border-primary-600/10 rounded-2xl p-6">
+            <h3 class="text-xl font-bold text-secondary mb-4">
+              الفوائد:
+            </h3>
+            <div class="flex flex-col gap-3">
+
+              @for (benefit of service.benefits; track benefit) {
+
+                <div class="flex items-center gap-3 text-gray-600">
+
+                  <i class="fa-solid fa-circle text-primary-600 text-[7px]"></i>
+
+                  <span>{{ benefit }}</span>
+
+                </div>
+
+              }
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+}
+
+<section id="process" class="relative overflow-hidden py-16 md:py-24 lg:py-28 bg-primary-50">
+
+  <div class="absolute inset-0 pointer-events-none overflow-hidden">
+
+    <i class="fa-solid fa-gears absolute text-primary-600/10
+      text-[400px] md:text-[750px] -left-40 top-1/2 -translate-y-1/2">
+    </i>
+
+  </div>
+
+  <div class="container relative">
+
+    <div class="text-center mb-12 md:mb-16">
+
+      <span class="inline-block px-4 py-2 rounded-full bg-primary-600/10 text-primary-700 text-sm font-semibold mb-4">
+        مراحل العمل
+      </span>
+
+      <h2 class="text-3xl md:text-5xl font-bold text-secondary mb-6">
+        كيف نعمل معك؟
+      </h2>
+
+      <p class="text-lg md:text-xl text-gray-600">
+        خطوات واضحة ومدروسة لتنفيذ مشروعك من البداية وحتى التشغيل
+      </p>
+
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+      @for (step of steps; track step.id) {
+
+        <div class="group relative bg-white p-8 rounded-2xl border border-gray-200
+          hover:border-primary-600/30 hover:-translate-y-2 transition-all duration-300">
+
+          <span class="absolute -top-4 right-5 w-10 h-10 rounded-full
+            bg-accent text-secondary font-bold flex items-center justify-center shadow-md">
+
+            {{ step.id }}
+
+          </span>
+
+          <div class="w-14 h-14 rounded-2xl bg-linear-to-br from-primary-700 to-primary-600
+            text-white flex items-center justify-center
+            group-hover:scale-110 transition-transform duration-300">
+
+            <i class="{{ step.icon }} text-2xl"></i>
+
+          </div>
+
+          <h3 class="text-xl font-bold text-secondary mt-5 mb-3">
+            {{ step.title }}
+          </h3>
+
+          <p class="text-gray-600 leading-relaxed">
+            {{ step.description }}
+          </p>
+
+        </div>
+
+      }
+
+    </div>
+
+  </div>
+
+</section>
+
+<div class="grid grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8 my-20 mx-4 md:my-20">
+
+      @for (item of experince; track item.id) {
+
+        <div class="group bg-white p-4 md:p-8 rounded-2xl border border-gray-200 flex flex-col items-center text-center
+          hover:bg-primary-50 hover:border-primary-600/30 hover:-translate-y-2 transition-all duration-500">
+
+          <div class="w-16 h-16 rounded-2xl bg-linear-to-br from-primary-700 to-primary-600
+            text-white flex items-center justify-center group-hover:scale-110 transition-all duration-500">
+            <i class="{{ item.icon }} text-3xl"></i>
+          </div>
+
+          <h3 class="text-3xl font-bold text-primary-700 mt-6 mb-4" dir="ltr">
+            {{ item.title }}
+          </h3>
+
+          <p class="text-gray-600 leading-relaxed mb-6">
+            {{ item.description }}
+          </p>
+
+        </div>
+      }
+
+</div>
