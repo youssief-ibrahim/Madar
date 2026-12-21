@@ -1,0 +1,316 @@
+<section id="hero" class="relative overflow-hidden py-20 md:py-28 bg-primary-50">
+
+  <div class="absolute inset-0 overflow-hidden pointer-events-none">
+
+    <i class="fa-solid fa-headset absolute text-primary-600/10
+      text-[350px] md:text-[650px] -left-40 top-1/2 -translate-y-1/2">
+    </i>
+
+  </div>
+
+  <div class="container relative flex flex-col items-center text-center">
+
+    <h1 class="text-4xl md:text-6xl font-bold text-secondary mb-6">
+      تواصل معنا
+    </h1>
+
+    <p class="text-lg md:text-xl text-gray-600 leading-relaxed max-w-3xl">
+      لو بتفكر في استخدام الطاقة الشمسية أو محتاج تعرف النظام
+      المناسب لمشروعك، تواصل معنا وفريق مدار هيساعدك
+      في اختيار الحل المناسب لاحتياجاتك.
+    </p>
+
+  </div>
+
+</section>
+
+<section id="contact-info" class="py-16 md:py-24 lg:py-28 bg-white">
+
+  <div class="container">
+
+    <div class="text-center mb-12 md:mb-16">
+
+      <span class="inline-block px-4 py-2 rounded-full bg-primary-50
+        text-primary-600 text-sm font-semibold mb-4">
+        معلومات التواصل
+      </span>
+
+      <h2 class="text-3xl md:text-5xl font-bold text-secondary mb-6">
+        نحن هنا لمساعدتك
+      </h2>
+
+      <p class="text-lg md:text-xl text-gray-600">
+        تواصل معنا بالطريقة المناسبة لك
+      </p>
+
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+      <div class="group bg-white p-8 rounded-2xl border border-gray-200
+        hover:bg-primary-50 hover:border-primary-600/30
+        hover:-translate-y-2 transition-all duration-300">
+
+        <div class="w-14 h-14 rounded-2xl bg-linear-to-br from-primary-700 to-primary-600
+          text-white flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+
+          <i class="fa-solid fa-phone text-2xl"></i>
+
+        </div>
+
+        <h3 class="text-xl font-bold text-secondary mt-5 mb-3">
+          اتصل بنا
+        </h3>
+
+        <p class="text-gray-600" dir="rtl">
+          01027259714
+        </p>
+
+      </div>
+
+      <div class="group bg-white p-8 rounded-2xl border border-gray-200
+        hover:bg-primary-50 hover:border-primary-600/30
+        hover:-translate-y-2 transition-all duration-300">
+
+        <div class="w-14 h-14 rounded-2xl bg-linear-to-br from-primary-700 to-primary-600
+          text-white flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+
+          <i class="fa-solid fa-location-dot text-2xl"></i>
+
+        </div>
+
+        <h3 class="text-xl font-bold text-secondary mt-5 mb-3">
+          العنوان
+        </h3>
+
+        <p class="text-gray-600 leading-relaxed">
+          جمهورية مصر العربية
+        </p>
+
+      </div>
+
+      <div class="group bg-white p-8 rounded-2xl border border-gray-200
+        hover:bg-primary-50 hover:border-primary-600/30
+        hover:-translate-y-2 transition-all duration-300">
+
+        <div class="w-14 h-14 rounded-2xl bg-linear-to-br from-primary-700 to-primary-600
+          text-white flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+
+          <i class="fa-regular fa-clock text-2xl"></i>
+
+        </div>
+
+        <h3 class="text-xl font-bold text-secondary mt-5 mb-3">
+          ساعات العمل
+        </h3>
+
+        <p class="text-gray-600 leading-relaxed">
+          تواصل معنا لمعرفة مواعيد العمل
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section id="contact-form" class="relative overflow-hidden py-16 md:py-24 lg:py-28 bg-background">
+
+  <div class="absolute inset-0 overflow-hidden pointer-events-none">
+
+    <i class="fa-regular fa-envelope absolute text-primary-600/5
+      text-[350px] md:text-[700px] -right-40 top-1/2 -translate-y-1/2">
+    </i>
+
+  </div>
+
+  <div class="container relative">
+
+    <div class="text-center mb-12">
+
+      <span class="inline-block px-4 py-2 rounded-full bg-primary-50
+        text-primary-600 text-sm font-semibold mb-4">
+        أرسل لنا رسالة
+      </span>
+
+      <h2 class="text-3xl md:text-5xl font-bold text-secondary mb-6">
+        كيف يمكننا مساعدتك؟
+      </h2>
+
+      <p class="text-lg md:text-xl text-gray-600">
+        املأ البيانات التالية وأخبرنا عن مشروعك واحتياجاتك
+      </p>
+
+    </div>
+
+    <form [formGroup]="contactForm" (ngSubmit)="submitForm()"
+      class="max-w-4xl mx-auto bg-white rounded-3xl border border-gray-200
+        shadow-xl p-5 sm:p-8 md:p-10 flex flex-col gap-6">
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+        <div class="flex flex-col gap-2">
+
+          <label for="name" class="font-medium text-secondary">
+            الاسم الكامل
+            <span class="text-danger">*</span>
+          </label>
+
+          <input id="name" type="text" formControlName="name"
+            placeholder="أدخل اسمك"
+            class="formInput">
+
+          @if (contactForm.controls.name.touched && contactForm.controls.name.invalid) {
+
+            <span class="text-danger text-sm">
+              أدخل اسمًا لا يقل عن 3 حروف
+            </span>
+
+          }
+
+        </div>
+
+        <div class="flex flex-col gap-2">
+
+          <label for="company" class="font-medium text-secondary">
+            اسم الشركة
+          </label>
+
+          <input id="company" type="text" formControlName="company"
+            placeholder="اسم شركتك أو مؤسستك"
+            class="formInput">
+
+        </div>
+
+        <div class="flex flex-col gap-2">
+
+          <label for="phone" class="font-medium text-secondary">
+            رقم الهاتف
+          </label>
+
+          <input id="phone" type="tel" formControlName="phone"
+            placeholder="01xxxxxxxxx"
+            class="formInput text-start" dir="ltr">
+
+          @if (contactForm.controls.phone.touched && contactForm.controls.phone.invalid) {
+
+            <span class="text-danger text-sm">
+              أدخل رقم هاتف مصري صحيح
+            </span>
+
+          }
+
+        </div>
+
+        <div class="flex flex-col gap-2">
+
+          <label for="email" class="font-medium text-secondary">
+            البريد الإلكتروني
+          </label>
+
+          <input id="email" type="email" formControlName="email"
+            placeholder="example@company.com"
+            class="formInput text-start" dir="ltr">
+
+          @if (contactForm.controls.email.touched && contactForm.controls.email.invalid) {
+
+            <span class="text-danger text-sm">
+              أدخل بريدًا إلكترونيًا صحيحًا
+            </span>
+
+          }
+
+        </div>
+
+      </div>
+
+      <p class="text-sm text-gray-500">
+        يرجى إدخال رقم الهاتف أو البريد الإلكتروني على الأقل.
+      </p>
+
+      @if (contactForm.controls.phone.touched &&
+           contactForm.controls.email.touched &&
+           !contactForm.controls.phone.value?.trim() &&
+           !contactForm.controls.email.value?.trim()) {
+
+        <p class="text-sm text-danger">
+          يجب إدخال وسيلة للتواصل معك
+        </p>
+
+      }
+
+      <div class="flex flex-col gap-2">
+
+        <label for="service" class="font-medium text-secondary">
+          نوع الخدمة المطلوبة
+          <span class="text-danger">*</span>
+        </label>
+
+        <select id="service" formControlName="service" class="formInput">
+
+          <option value="" disabled>اختر نوع الخدمة</option>
+
+          @for (service of services; track service) {
+
+            <option [value]="service">
+              {{ service }}
+            </option>
+
+          }
+
+        </select>
+
+        @if (contactForm.controls.service.touched && contactForm.controls.service.invalid) {
+
+          <span class="text-danger text-sm">
+            يرجى اختيار نوع الخدمة
+          </span>
+
+        }
+
+      </div>
+
+      <div class="flex flex-col gap-2">
+
+        <label for="message" class="font-medium text-secondary">
+          تفاصيل المشروع
+          <span class="text-danger">*</span>
+        </label>
+
+        <textarea id="message" formControlName="message"
+          rows="6"
+          placeholder="أخبرنا عن مشروعك واحتياجاتك بالتفصيل..."
+          class="formInput resize-y">
+        </textarea>
+
+        @if (contactForm.controls.message.touched && contactForm.controls.message.invalid) {
+
+          <span class="text-danger text-sm">
+            يرجى كتابة تفاصيل المشروع في 10 حروف على الأقل
+          </span>
+
+        }
+
+      </div>
+
+      <div class="flex justify-start">
+
+        <button type="submit"
+          class="flex items-center justify-center gap-3 px-8 py-4 rounded-xl
+            bg-primary-600 hover:bg-primary-700 text-white text-lg font-semibold
+            shadow-md transition-all duration-300 cursor-pointer">
+
+          إرسال الطلب
+          <i class="fa-regular fa-paper-plane"></i>
+
+        </button>
+
+      </div>
+
+    </form>
+
+  </div>
+
+</section>
