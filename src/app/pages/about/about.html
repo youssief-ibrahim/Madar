@@ -29,3 +29,256 @@
 
 </section>
 
+<section id="about" class="py-16 md:py-24 lg:py-28 bg-white">
+
+  <div class="container">
+
+    <div class="grid grid-cols-1 lg:grid-cols-2 items-center gap-10 lg:gap-16">
+
+      <div class="bg-linear-to-br from-primary-700 to-primary-600 rounded-3xl p-2 md:p-4 shadow-xl">
+
+        <img src="/assets/about2.png" alt="مشروعات مدار للطاقة الشمسية"
+          class="w-full aspect-square object-fill rounded-2xl border-4 border-white/20"
+          loading="lazy">
+
+      </div>
+
+      <div>
+
+        <span class="inline-block px-4 py-2 rounded-full bg-primary-50 text-primary-600 text-sm font-semibold mb-5">
+          مدار للطاقة المتجددة
+        </span>
+
+        <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-secondary leading-[1.4] mb-8">
+          شريكك الهندسي
+          <span class="block text-primary-600">
+            في مجال الطاقة الشمسية
+          </span>
+        </h2>
+
+        <p class="text-lg text-gray-600 leading-relaxed mb-6">
+          <strong class="text-secondary">من نحن:</strong>
+          شركة متخصصة في تصميم وتركيب أنظمة الطاقة الشمسية
+          للمنازل والمصانع والمزارع والمنشآت التجارية، مع الاهتمام
+          بجودة التنفيذ وكفاءة الأنظمة.
+        </p>
+
+        <p class="text-lg text-gray-600 leading-relaxed mb-6">
+          <strong class="text-secondary">ما نقدمه:</strong>
+          خدمات متكاملة تبدأ من معاينة الموقع ودراسة احتياجات
+          العميل، مرورًا بالتصميم والتوريد والتركيب، وحتى
+          التشغيل والصيانة.
+        </p>
+
+        <p class="text-lg text-gray-600 leading-relaxed">
+          <strong class="text-secondary">لماذا تختار مدار؟</strong>
+          نهتم بتقديم الحل المناسب لكل مشروع، واختيار المعدات
+          بعناية، والالتزام بالمواعيد، ومتابعة أداء النظام
+          بعد الانتهاء من التركيب.
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section id="values" class="relative overflow-hidden py-16 md:py-24 bg-background">
+
+  <div class="absolute inset-0 overflow-hidden pointer-events-none">
+
+    <i class="fa-solid fa-leaf absolute text-primary-600/10
+      text-[350px] md:text-[650px] -right-40 top-1/2 -translate-y-1/2">
+    </i>
+
+  </div>
+
+  <div class="container relative">
+
+    <div class="text-center mb-12 md:mb-16">
+
+      <span class="inline-block px-4 py-2 rounded-full bg-primary-50 text-primary-600 text-sm font-semibold mb-4">
+        قيمنا ورؤيتنا
+      </span>
+
+      <h2 class="text-3xl md:text-5xl font-bold text-secondary mb-6">
+        المبادئ التي نعمل بها
+      </h2>
+
+      <p class="text-lg md:text-xl text-gray-600">
+        نؤمن بأن نجاح أي مشروع يبدأ من التخطيط الجيد والالتزام بالجودة
+      </p>
+
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+
+      @for (item of values; track item.id) {
+
+        <div class="group bg-white p-8 rounded-2xl border border-gray-200
+          hover:border-primary-600/30 hover:-translate-y-2 transition-all duration-300">
+
+          <div class="w-16 h-16 rounded-2xl bg-linear-to-br from-primary-700 to-primary-600
+            text-white flex items-center justify-center shadow-md
+            group-hover:scale-110 transition-transform duration-300">
+
+            <i class="{{ item.icon }} text-3xl"></i>
+
+          </div>
+
+          <h3 class="text-2xl font-bold text-secondary mt-6 mb-4">
+            {{ item.title }}
+          </h3>
+
+          <p class="text-lg text-gray-600 leading-relaxed">
+            {{ item.description }}
+          </p>
+
+        </div>
+
+      }
+
+    </div>
+
+  </div>
+
+</section>
+
+<section id="quality" class="relative overflow-hidden py-16 md:py-24 bg-primary-50">
+
+  <div class="absolute inset-0 overflow-hidden pointer-events-none">
+
+    <i class="fa-solid fa-gear absolute text-primary-600/10
+      text-[400px] md:text-[750px] -left-40 top-1/2 -translate-y-1/2">
+    </i>
+
+  </div>
+
+  <div class="container relative">
+
+    <div class="text-center mb-12 md:mb-16">
+
+      <span class="inline-block px-4 py-2 rounded-full bg-primary-600/10 text-primary-600 text-sm font-semibold mb-4">
+        الجودة والسلامة
+      </span>
+
+      <h2 class="text-3xl md:text-5xl font-bold text-secondary mb-6">
+        معايير نحرص على تطبيقها
+      </h2>
+
+      <p class="text-lg md:text-xl text-gray-600">
+        نهتم بجودة المعدات وسلامة التنفيذ وكفاءة أنظمة الطاقة الشمسية
+      </p>
+
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+      @for (item of quality; track item.id) {
+
+        <div class="group flex flex-col items-center text-center bg-white p-8 rounded-2xl
+          border border-gray-200 hover:border-primary-600/30
+          hover:-translate-y-2 transition-all duration-300">
+
+          <div class="w-14 h-14 rounded-2xl bg-linear-to-br from-primary-700 to-primary-600
+            text-white flex items-center justify-center shadow-md
+            group-hover:scale-110 transition-transform duration-300">
+
+            <i class="{{ item.icon }} text-2xl"></i>
+
+          </div>
+
+          <h3 class="text-xl font-bold text-secondary mt-5 mb-3">
+            {{ item.title }}
+          </h3>
+
+          <p class="text-gray-600 leading-relaxed">
+            {{ item.description }}
+          </p>
+
+        </div>
+
+      }
+
+    </div>
+
+  </div>
+
+</section>
+
+<section id="process" class="py-16 md:py-24 lg:py-28 bg-white">
+
+  <div class="container">
+
+    <div class="text-center mb-12 md:mb-16">
+
+      <span class="inline-block px-4 py-2 rounded-full bg-primary-50 text-primary-600 text-sm font-semibold mb-4">
+        مراحل العمل
+      </span>
+
+      <h2 class="text-3xl md:text-5xl font-bold text-secondary mb-6">
+        كيف نعمل معك؟
+      </h2>
+
+      <p class="text-lg md:text-xl text-gray-600">
+        خطوات واضحة من بداية دراسة المشروع وحتى التشغيل والمتابعة
+      </p>
+
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+      @for (step of steps; track step.id) {
+
+        <div class="group relative bg-white p-8 rounded-2xl border border-gray-200
+          hover:border-primary-600/30 hover:bg-primary-50
+          hover:-translate-y-2 transition-all duration-300">
+
+          <span class="absolute -top-4 right-5 w-10 h-10 rounded-full
+            bg-accent text-secondary font-bold flex items-center justify-center shadow-md">
+
+            {{ step.id }}
+
+          </span>
+
+          <div class="w-14 h-14 rounded-2xl bg-linear-to-br from-primary-700 to-primary-600
+            text-white flex items-center justify-center mt-3
+            group-hover:scale-110 transition-transform duration-300">
+
+            <i class="{{ step.icon }} text-2xl"></i>
+
+          </div>
+
+          <h3 class="text-xl font-bold text-secondary mt-5 mb-3">
+            {{ step.title }}
+          </h3>
+
+          <p class="text-gray-600 leading-relaxed">
+            {{ step.description }}
+          </p>
+
+        </div>
+
+      }
+
+    </div>
+
+    <div class="max-w-3xl mx-auto mt-12 p-6 rounded-2xl bg-primary-50
+      border border-primary-600/20 text-center">
+
+      <p class="text-gray-600 leading-relaxed">
+
+        <strong class="text-primary-700">التزامنا:</strong>
+
+        نحرص على التواصل المستمر مع عملائنا والالتزام بالمواعيد
+        والمواصفات المتفق عليها في كل مرحلة من مراحل المشروع.
+
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
