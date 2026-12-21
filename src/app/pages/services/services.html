@@ -28,44 +28,32 @@
 
 </section>
 
-<section id="service" class="relative isolate overflow-hidden py-20 md:py-32 bg-white">
 
-  <div class="absolute inset-0 pointer-events-none overflow-hidden z-0">
+<section id="service" class="relative overflow-hidden py-16 md:py-24 lg:py-28 bg-white">
 
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
-      stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"
-      class="absolute text-primary-600/10 w-[120%] md:w-[60%] h-auto max-w-none
-      top-1/3 -translate-y-1/2 -right-1/3 md:-right-1/4 lg:-right-1/6">
+  <div class="absolute inset-0 pointer-events-none overflow-hidden">
 
-      <circle cx="12" cy="12" r="4"></circle>
-      <path d="M12 2v2"></path>
-      <path d="M12 20v2"></path>
-      <path d="m4.93 4.93 1.42 1.42"></path>
-      <path d="m17.65 17.65 1.42 1.42"></path>
-      <path d="M2 12h2"></path>
-      <path d="M20 12h2"></path>
-      <path d="m6.35 17.65-1.42 1.42"></path>
-      <path d="m19.07 4.93-1.42 1.42"></path>
-
-    </svg>
+    <i class="fa-solid fa-sun absolute text-primary-600/10
+      text-[400px] md:text-[700px] -right-40 top-1/2 -translate-y-1/2">
+    </i>
 
   </div>
 
-  <div class="container relative z-10">
+  <div class="container relative">
 
     <div class="text-center mb-12 md:mb-16">
 
       <span class="inline-block px-4 py-2 rounded-full bg-primary-50 text-primary-600 text-sm font-semibold mb-4">
-        خدماتنا
+        ما نقدمه
       </span>
 
-      <h2 class="text-3xl md:text-5xl font-bold text-gray-900 mb-6">
+      <h2 class="text-3xl md:text-5xl font-bold text-secondary mb-6">
         حلول متكاملة للطاقة المتجددة
       </h2>
 
-      <p class="text-lg md:text-xl text-gray-600 max-w-3xl leading-relaxed mx-auto">
-        نقدم مجموعة من الخدمات التي تساعدك على الاستفادة من الطاقة الشمسية
-        وتقليل استهلاك الكهرباء بما يناسب احتياجات مشروعك.
+      <p class="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
+        خدمات متنوعة تناسب احتياجات المنازل والمصانع والمزارع
+        وتساعد على الاستفادة من الطاقة الشمسية.
       </p>
 
     </div>
@@ -74,21 +62,33 @@
 
       @for (service of services; track service.id) {
 
-        <div class="group bg-white p-8 rounded-2xl border border-gray-200 hover:bg-primary-50
-          hover:border-primary-600/30 hover:-translate-y-2 transition-all duration-500">
+        <div class="group flex flex-col bg-white p-8 rounded-2xl border border-gray-200
+          hover:bg-primary-50 hover:border-primary-600/30
+          hover:-translate-y-2 transition-all duration-300">
 
           <div class="w-16 h-16 rounded-2xl bg-linear-to-br from-primary-700 to-primary-600
-            text-white flex items-center justify-center group-hover:scale-110 transition-all duration-500">
+            text-white flex items-center justify-center
+            group-hover:scale-110 transition-transform duration-300">
+
             <i class="{{ service.icon }} text-3xl"></i>
+
           </div>
 
-          <h3 class="text-xl md:text-2xl font-bold text-gray-900 mt-6 mb-4">
+          <h3 class="text-xl md:text-2xl font-bold text-secondary mt-6 mb-4">
             {{ service.title }}
           </h3>
 
           <p class="text-gray-600 leading-relaxed mb-6">
             {{ service.description }}
           </p>
+
+          <a [href]="'#service-' + service.id"
+            class="flex items-center gap-2 text-primary-700 font-semibold mt-auto">
+
+            تفاصيل الخدمة
+            <i class="fa-solid fa-arrow-left"></i>
+
+          </a>
 
         </div>
 
