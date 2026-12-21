@@ -1,0 +1,33 @@
+
+.clients-slider {
+  animation: marquee 15s linear infinite;
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(-50%);
+  }
+
+  to {
+    transform: translateX(0);
+  }
+}
+
+/* Instant Pause */
+.marquee-wrapper:hover .clients-slider,
+.marquee-wrapper:active .clients-slider {
+  animation-play-state: paused;
+}
+
+/* Blur Other Cards */
+.clients-slider:has(.logo-card:hover) .logo-card:not(:hover) {
+  filter: blur(3px);
+  opacity: 0.3;
+}
+
+/* Highlight Hovered Card */
+.logo-card:hover {
+  filter: blur(0);
+  opacity: 1;
+  border-color: var(--color-primary-600);
+}

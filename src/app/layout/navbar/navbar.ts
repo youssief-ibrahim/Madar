@@ -12,7 +12,7 @@ export class Navbar {
   isMenuOpen = signal(false);
 
   navLinks = [
-    { label: 'الرئيسية', path: '/' },
+    { label: 'الرئيسية', path: '/home' },
     { label: 'من نحن', path: '/about' },
     { label: 'الخدمات', path: '/services' },
     { label: 'تواصل معنا', path: '/contact' }
