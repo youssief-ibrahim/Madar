@@ -1,9 +1,10 @@
 import { Component } from '@angular/core';
 import { RouterLink } from '@angular/router';
+import { ScrollReveal } from '../../core/directives/scroll-reveal';
 
 @Component({
   selector: 'app-services',
-  imports: [RouterLink],
+  imports: [RouterLink, ScrollReveal],
   templateUrl: './services.html',
   styleUrl: './services.css',
 })

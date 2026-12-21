@@ -1,9 +1,10 @@
 import { Component } from '@angular/core';
 import { FormControl, FormGroup, ReactiveFormsModule, Validators } from '@angular/forms';
+import { ScrollReveal } from '../../core/directives/scroll-reveal';
 
 @Component({
   selector: 'app-contact',
-  imports: [ReactiveFormsModule],
+  imports: [ReactiveFormsModule,ScrollReveal],
   templateUrl: './contact.html',
   styleUrl: './contact.css',
 })

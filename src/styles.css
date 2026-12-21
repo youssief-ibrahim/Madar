@@ -50,3 +50,23 @@ body {
   -ms-overflow-style: none;
   scrollbar-width: none;
 }
+
+/* Scroll Reveal */
+.scroll-hidden {
+  opacity: 0;
+  translate: 0 40px;
+  transition: opacity 0.8s ease, translate 0.8s ease;
+}
+
+.scroll-hidden.scroll-visible {
+  opacity: 1;
+  translate: 0 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scroll-hidden {
+    opacity: 1;
+    translate: none;
+    transition: none;
+  }
+}

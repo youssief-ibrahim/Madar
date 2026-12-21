@@ -2,7 +2,7 @@
   bg-[linear-gradient(to_left,#052E16ED,#14532DCC,#15803D55),url('/assets/hero.png')]
   bg-cover bg-center bg-no-repeat">
 
-  <div class="container flex flex-col items-center justify-center text-center">
+  <div appScrollReveal class="container flex flex-col items-center justify-center text-center">
 
     <h1 class="text-4xl md:text-5xl lg:text-7xl font-extrabold text-white leading-[1.3] mb-6">
       حلول الطاقة الشمسية
@@ -54,7 +54,7 @@
 
 <section id="clients" class="py-12 md:py-16 lg:py-20 bg-white border-y border-gray-100">
 
-  <div class="container text-center mb-8 md:mb-12">
+  <div appScrollReveal class="container text-center mb-8 md:mb-12">
 
     <span class="inline-block px-4 py-2 rounded-full bg-primary-50 text-primary-600 text-sm font-semibold mb-4">
       شركاء النجاح
@@ -70,7 +70,7 @@
 
   </div>
 
-  <div class="marquee-wrapper relative overflow-hidden" dir="ltr">
+  <div appScrollReveal class="marquee-wrapper relative overflow-hidden" dir="ltr">
 
     <div class="clients-slider flex w-max py-8">
 
@@ -107,7 +107,7 @@
 
   </div>
 
-  <button routerLink="/contact" class="myButton mx-auto">
+  <button appScrollReveal routerLink="/contact" class="myButton mx-auto">
     انضم إلى قائمة عملائنا
   </button>
 
@@ -139,7 +139,7 @@
 
   <div class="container relative z-10">
 
-    <div class="text-center mb-12 md:mb-16">
+    <div appScrollReveal class="text-center mb-12 md:mb-16">
 
       <span class="inline-block px-4 py-2 rounded-full bg-primary-50 text-primary-600 text-sm font-semibold mb-4">
         خدماتنا
@@ -160,7 +160,7 @@
 
       @for (service of services; track service.id) {
 
-        <div class="group bg-white p-8 rounded-2xl border border-gray-200 hover:bg-primary-50
+        <div appScrollReveal class="group bg-white p-8 rounded-2xl border border-gray-200 hover:bg-primary-50
           hover:border-primary-600/30 hover:-translate-y-2 transition-all duration-500">
 
           <div class="w-16 h-16 rounded-2xl bg-linear-to-br from-primary-700 to-primary-600
@@ -182,7 +182,7 @@
 
     </div>
 
-    <button routerLink="/services" class="myButton mx-auto mt-10">
+    <button appScrollReveal routerLink="/services" class="myButton mx-auto mt-10">
       اكتشف المزيد عن خدماتنا
     </button>
 
@@ -190,7 +190,7 @@
 
       @for (item of experince; track item.id) {
 
-        <div class="group bg-white p-4 md:p-8 rounded-2xl border border-gray-200 flex flex-col items-center text-center
+        <div appScrollReveal class="group bg-white p-4 md:p-8 rounded-2xl border border-gray-200 flex flex-col items-center text-center
           hover:bg-primary-50 hover:border-primary-600/30 hover:-translate-y-2 transition-all duration-500">
 
           <div class="w-16 h-16 rounded-2xl bg-linear-to-br from-primary-700 to-primary-600
@@ -237,14 +237,14 @@
 
     <div class="grid grid-cols-1 lg:grid-cols-2 items-center gap-10 lg:gap-16">
 
-      <div class="bg-linear-to-br from-primary-700 to-primary-600/75 rounded-3xl p-2 md:p-4">
+      <div appScrollReveal class="bg-linear-to-br from-primary-700 to-primary-600/75 rounded-3xl p-2 md:p-4">
 
         <img src="assets/about.png" alt="مشروعات الطاقة الشمسية" loading="lazy"
           class="w-full mx-auto aspect-square object-fill rounded-2xl border-4 border-white/20">
 
       </div>
 
-      <div>
+      <div appScrollReveal>
 
         <span class="inline-block px-4 py-2 rounded-full bg-primary-50 text-primary-600 text-sm font-semibold mb-4">
           من نحن
